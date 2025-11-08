@@ -1,0 +1,8 @@
+# Ignora arquivos compilados do Java 
+*.class 
+bin/ 
+ 
+# Ignora arquivos da IDE Eclipse 
+.project 
+.classpath 
+.settings/ 
